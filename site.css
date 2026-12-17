@@ -506,3 +506,5 @@ a.card:hover .arrow { transform: translateX(3px); }
 .commerce-list dt { color: var(--deep); font-weight: 700; }
 .commerce-list dd { margin: 0; color: var(--body); }
 .site-nav .btn-primary, .site-nav .btn-primary:hover { padding: 0 14px; color: #fff; }
+.proof .proof-text strong { font-size: 1.1rem; padding-top: .35em; }
+a.sr-only:focus { position: fixed; z-index: 50; top: 8px; left: 8px; width: auto; height: auto; padding: 8px 14px; clip: auto; border-radius: 8px; color: #fff; background: var(--deep); }
