@@ -513,3 +513,7 @@ a.sr-only:focus { position: fixed; z-index: 50; top: 8px; left: 8px; width: auto
 .voice blockquote { position: relative; margin: 0; padding-top: 28px; color: var(--ink); font-size: .95rem; line-height: 1.9; }
 .voice blockquote::before { content: "“"; position: absolute; top: -6px; left: -2px; color: var(--apricot); font: 700 3rem/1 Georgia, serif; }
 .voice figcaption { margin-top: auto; padding-top: 16px; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .06em; }
+.qual-list { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.qual-list li { position: relative; padding-left: 16px; }
+.qual-list li::before { content: ""; position: absolute; left: 2px; top: .8em; width: 6px; height: 6px; border-radius: 50%; background: var(--brand); }
+.qual-line { display: inline-block; margin-top: 14px; padding: 6px 12px; border: 1px solid var(--line-strong); border-radius: 8px; color: var(--deep); background: var(--surface); font-size: .84rem; font-weight: 600; }
