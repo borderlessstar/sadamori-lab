@@ -508,3 +508,8 @@ a.card:hover .arrow { transform: translateX(3px); }
 .site-nav .btn-primary, .site-nav .btn-primary:hover { padding: 0 14px; color: #fff; }
 .proof .proof-text strong { font-size: 1.1rem; padding-top: .35em; }
 a.sr-only:focus { position: fixed; z-index: 50; top: 8px; left: 8px; width: auto; height: auto; padding: 8px 14px; clip: auto; border-radius: 8px; color: #fff; background: var(--deep); }
+@media (min-width: 720px) { .proof.proof-2 { grid-template-columns: repeat(2, 1fr); } }
+.voice { margin: 0; }
+.voice blockquote { position: relative; margin: 0; padding-top: 28px; color: var(--ink); font-size: .95rem; line-height: 1.9; }
+.voice blockquote::before { content: "“"; position: absolute; top: -6px; left: -2px; color: var(--apricot); font: 700 3rem/1 Georgia, serif; }
+.voice figcaption { margin-top: auto; padding-top: 16px; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .06em; }
