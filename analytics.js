@@ -1,9 +1,10 @@
 /*
- * 貞盛対話研究所 アクセス解析（Google アナリティクス 4）
+ * 貞盛対話研究所 アクセス解析（Google アナリティクス 4 ＋ Microsoft Clarity）
  * 画面には何も表示しません（ポップアップなし）。
- * IDを変えるときは、下の1行だけを書き換えてください。
+ * IDを変えるときは、下の2行だけを書き換えてください。
  */
 var GA4_ID = 'G-J12MNK5N3F';      // Google アナリティクスの測定ID（G- で始まる）
+var CLARITY_ID = 'zw26d404a4';    // Microsoft Clarity のプロジェクトID
 
 (function () {
   /* --- 自分の端末を計測しない設定 ---
@@ -45,9 +46,17 @@ var GA4_ID = 'G-J12MNK5N3F';      // Google アナリティクスの測定ID（G
   window.gtag('js', new Date());
   window.gtag('config', GA4_ID);
 
+  /* --- Microsoft Clarity（ヒートマップ・操作の録画） --- */
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+    t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+  })(window, document, 'clarity', 'script', CLARITY_ID);
+
   /* --- ボタンのクリック計測 --- */
   function send(name, text) {
     window.gtag('event', name, { link_text: text, transport_type: 'beacon' });
+    window.clarity('event', name);
   }
 
   document.addEventListener('click', function (e) {
