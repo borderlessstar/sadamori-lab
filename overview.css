@@ -9,7 +9,7 @@ body { margin: 0; padding: 0; background: #f7eee7; color: var(--ink); font-size:
 .tagline { color: var(--plum); margin-block: 4px 3px; font-size: 1.08rem; font-weight: 770; }
 .sheet > section { margin-top: 4mm; }
 .sheet h2 { margin-bottom: 2mm; color: var(--plum); font-size: 1.15rem; }
-.options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2mm; padding: 0; list-style: none; }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2mm; padding: 0; list-style: none; }
 .options li { display: grid; align-content: start; padding: 2mm 3mm; border-top: 1px solid var(--line); background: #fbf2ed; }
 .options li span, .formats dd, .sample-rows p { font-size: .865rem; }
 .formats { margin: 0; }
